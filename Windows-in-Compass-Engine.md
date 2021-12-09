@@ -37,7 +37,9 @@ Scenes are a nice way to contain different areas of your game. This is most like
 
 Render is for rendering things, tick is a per-frame update. Basically what you would put in the `while True` loop. Setup is any setup done before running the scene's code.
 
-TO SWITCH SCENES, USE `scene.next_scene = Scene(self.window, self.clock)`
+TO SWITCH SCENES, USE 
+
+`scene.next_scene = Scene(self.window, self.clock)`
 
 `clock = pygame.time.Clock()`
 
