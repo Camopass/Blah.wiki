@@ -59,32 +59,33 @@ TO SWITCH SCENES, USE
 
 This stuff must be done manually.
 
-```for event in pygame.event.get():`
-    `if event.type == pygame.QUIT:`
-        `pygame.quit()`
-        `p.close()`
-        `running = False`
-    `if event.type == pygame.VIDEORESIZE:`
-        `window.window_surface = pygame.display.set_mode(size=(event.w, event.h), flags=pygame.RESIZABLE)`
-        `window.update_resize()`
-    `if event.type == pygame.MOUSEBUTTONDOWN:`
-        `if event.button == pygame.BUTTON_RIGHT:`
-            `window.right_click = True`
-        `if event.button == pygame.BUTTON_LEFT:`
-            `window.left_click = True`
-        `window.mouse_down(event.button)`
-        `scene.mouse_up(event.button)`
-    `if event.type == pygame.MOUSEBUTTONUP:`
-        `if event.button == pygame.BUTTON_RIGHT:`
-            `window.right_click = False`
-        `if event.button == pygame.BUTTON_LEFT:`
-            `window.left_click = False`
-        `window.mouse_up(event.button)`
-        `scene.mouse_up(event.button)`
-    `if event.type == pygame.KEYDOWN:  # Fullscreen by pressing F11`
-        `if event.key == pygame.K_F11:`
-            `window.windowed() if window.is_fullscreen else window.fullscreen()`
-        `if event.key == pygame.K_F12:`
-            `dir = os.environ["USERPROFILE"] + f"/Desktop/{datetime.date.today()}.png"`
-            `pygame.image.save(window.screen, dir)```
-
+```
+for event in pygame.event.get():
+    if event.type == pygame.QUIT:
+        pygame.quit()
+        p.close()
+        running = False
+    if event.type == pygame.VIDEORESIZE:
+        window.window_surface = pygame.display.set_mode(size=(event.w, event.h), flags=pygame.RESIZABLE)
+        window.update_resize()
+    if event.type == pygame.MOUSEBUTTONDOWN:
+        if event.button == pygame.BUTTON_RIGHT:
+            window.right_click = True
+        if event.button == pygame.BUTTON_LEFT:
+            window.left_click = True
+        window.mouse_down(event.button)
+        scene.mouse_up(event.button)
+    if event.type == pygame.MOUSEBUTTONUP:
+        if event.button == pygame.BUTTON_RIGHT:
+            window.right_click = False
+        if event.button == pygame.BUTTON_LEFT:
+            window.left_click = False
+        window.mouse_up(event.button)
+        scene.mouse_up(event.button)
+    if event.type == pygame.KEYDOWN:  # Fullscreen by pressing F11
+        if event.key == pygame.K_F11:
+            window.windowed() if window.is_fullscreen else window.fullscreen()
+        if event.key == pygame.K_F12:
+            dir = os.environ["USERPROFILE"] + f"/Desktop/{datetime.date.today()}.png"
+            pygame.image.save(window.screen, dir)
+```
