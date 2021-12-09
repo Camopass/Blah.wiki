@@ -59,7 +59,7 @@ TO SWITCH SCENES, USE
 
 This stuff must be done manually.
 
-`for event in pygame.event.get():`
+```for event in pygame.event.get():`
     `if event.type == pygame.QUIT:`
         `pygame.quit()`
         `p.close()`
@@ -86,5 +86,5 @@ This stuff must be done manually.
             `window.windowed() if window.is_fullscreen else window.fullscreen()`
         `if event.key == pygame.K_F12:`
             `dir = os.environ["USERPROFILE"] + f"/Desktop/{datetime.date.today()}.png"`
-            `pygame.image.save(window.screen, dir)`
+            `pygame.image.save(window.screen, dir)```
 
