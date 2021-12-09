@@ -1,3 +1,3 @@
 Welcome to the Blah wiki!
 
-Time for work JamieFailure have fun.
+Here contains all the information for Blah and Compass engine.
